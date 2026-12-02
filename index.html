@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>mobiledev – Small, focused apps for Android</title>
-  <meta name="description" content="mobiledev makes free, focused Android apps: Dotify, a dot matrix always-on display; Cineframe, a 65:24 panoramic camera; and Animate, a hand-drawn animation app, coming soon.">
+  <meta name="description" content="mobiledev makes free, focused Android apps: Dotify, a dot matrix always-on display; Cineframe, a 65:24 panoramic camera; and Animate, a hand-drawn animation app.">
   <link rel="icon" type="image/png" href="img/dotify/icon.png">
   <meta property="og:title" content="mobiledev – Small, focused apps for Android">
-  <meta property="og:description" content="Dotify, Cineframe, and Animate (coming soon).">
+  <meta property="og:description" content="Dotify, Cineframe, and Animate.">
   <meta property="og:image" content="img/dotify/icon.png">
   <meta name="theme-color" content="#0A0A0C">
   <style>
@@ -66,7 +66,6 @@
     .app-pills a { display: flex; align-items: center; gap: 10px; padding: 8px 18px 8px 8px; border: 1px solid var(--line); background: var(--card); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; }
     .app-pills a:hover { border-color: #44444F; }
     .app-pills img { width: 34px; height: 34px; border-radius: 10px; }
-    .soon-tag { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #E9D5FF; background: rgba(139, 92, 246, .22); border-radius: 999px; padding: 2px 8px; }
 
     /* App showcase */
     .app { padding: 56px 0; }
@@ -103,15 +102,9 @@
     .pano img { width: 100%; height: auto; aspect-ratio: 65 / 24; object-fit: cover; border: 2px solid var(--cine-2); border-radius: 8px; }
 
     /* Animate */
-    #animate { --accent: var(--anim); --glow: var(--anim-2); }
+    #animate { --accent: var(--anim); --glow: var(--anim-2); --btn-bg: linear-gradient(135deg, var(--anim), var(--anim-2)); --btn-fg: #fff; }
     .tablet { position: relative; width: 100%; border-radius: 22px; border: 8px solid #1F1F25; overflow: hidden; background: #000; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .8), 0 0 0 1px #2C2C34; }
     .tablet video, .tablet img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
-    .ribbon { position: absolute; top: 16px; left: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; background: rgba(18, 8, 31, .82); backdrop-filter: blur(6px); border: 1px solid rgba(192, 38, 211, .45); font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F3E8FF; }
-    .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--anim-2); box-shadow: 0 0 0 0 rgba(192, 38, 211, .7); animation: pulse 1.8s infinite; }
-    @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(192, 38, 211, 0); } 100% { box-shadow: 0 0 0 0 rgba(192, 38, 211, 0); } }
-    .soon-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(139, 92, 246, .16); border: 1px solid rgba(139, 92, 246, .4); color: #DDD6FE; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 18px; }
-    .btn-soon { background: linear-gradient(135deg, var(--anim), var(--anim-2)); color: #fff; opacity: .55; cursor: default; }
-    .btn-soon:hover { transform: none; }
 
     /* About + contact */
     .about { padding: 80px 0 72px; }
@@ -156,7 +149,6 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .btn { transition: none; }
-      .pulse { animation: none; }
     }
   </style>
 </head>
@@ -178,11 +170,11 @@
       <div class="wrap">
         <p class="eyebrow">Independent Android apps</p>
         <h1>Small apps that do<br><span class="grad">one thing beautifully</span></h1>
-        <p class="lead">We make free, focused apps for Android: a glowing dot matrix always-on display, a panoramic cinema camera, and soon, a hand-drawn animation studio in your pocket.</p>
+        <p class="lead">We make free, focused apps for Android: a glowing dot matrix always-on display, a panoramic cinema camera, and a hand-drawn animation studio in your pocket.</p>
         <ul class="app-pills">
           <li><a href="#dotify"><img src="img/dotify/icon.png" alt="" width="34" height="34">Dotify</a></li>
           <li><a href="#cineframe"><img src="img/cineframe/icon.png" alt="" width="34" height="34">Cineframe</a></li>
-          <li><a href="#animate"><img src="img/animate/icon.png" alt="" width="34" height="34">Animate <span class="soon-tag">Soon</span></a></li>
+          <li><a href="#animate"><img src="img/animate/icon.png" alt="" width="34" height="34">Animate</a></li>
         </ul>
       </div>
     </section>
@@ -264,12 +256,11 @@
       </div>
     </section>
 
-    <!-- Animate (coming soon) -->
+    <!-- Animate -->
     <section class="app" id="animate">
       <div class="wrap">
         <div class="showcase">
           <div class="copy">
-            <span class="soon-badge"><span class="pulse" aria-hidden="true"></span>Coming soon</span>
             <div class="app-head">
               <img src="img/animate/icon.png" alt="" width="64" height="64">
               <div>
@@ -286,13 +277,15 @@
               <li>Export to MP4, GIF or PNG</li>
             </ul>
             <div class="actions">
-              <span class="btn btn-soon" aria-disabled="true">Coming soon to Google Play</span>
+              <a class="btn btn-app" href="https://play.google.com/store/apps/details?id=com.animate_app.app">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6 13.5 12l-9.3 9.4c-.3-.2-.5-.6-.5-1V3.6c0-.4.2-.8.5-1Zm10.4 10.5 2.3 2.3-10.6 6a1 1 0 0 1-.6.2l8.9-8.5Zm3.6-3.6 2.6 1.5c.8.5.8 1.6 0 2l-2.6 1.6-2.6-2.6 2.6-2.5ZM6.3 2.4a1 1 0 0 1 .6.1l10.6 6-2.3 2.3-8.9-8.4Z"/></svg>
+                Get it on Google Play
+              </a>
             </div>
           </div>
           <div class="media">
             <div class="tablet">
               <video src="img/animate/demo.mp4" poster="img/animate/demo-poster.jpg" autoplay muted loop playsinline width="1280" height="800" aria-label="Drawing and playing back an animation in Animate"></video>
-              <span class="ribbon"><span class="pulse" aria-hidden="true"></span>Coming soon</span>
             </div>
           </div>
         </div>
