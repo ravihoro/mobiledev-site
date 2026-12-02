@@ -1,3 +1,5 @@
+OWNERDOMAIN=mobiledev-site.pages.dev
+
 # InMobi
 inmobi.com, 94cf70eb4ada4751968ac379b7c0eb25, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
@@ -478,3 +480,6 @@ sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5828, RESELLER, d53b998a7bd4ecd2
 vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
 zmaticoo.com, 5135195, RESELLER
+
+# ironSource
+ironsrc.com, 696519, DIRECT
